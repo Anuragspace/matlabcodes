@@ -1,0 +1,15 @@
+close all;
+clear all;
+clc; 
+Fs = 10000;
+dur = 50e-3;
+t = 0:1/Fs:dur;
+x(t <= 25e-3) = 0;
+x(t > 25e-3 & t <= 40e-3) = 2.*cos(2*pi*800*t(t > 25e-3 & t <= 40e-3));
+x(t > 40e-3) = 3 * sin(2 * pi * 250* t(t > 40e-3)) + sin(2 * pi * 500* t(t > 40e-3));
+plot(t, x);
+xlabel( 'Time (ms)');
+ylabel('Voltage (V)');
+title('Signal (x(t))');
+grid on;
+axis auto;

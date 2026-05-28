@@ -1,0 +1,28 @@
+clc
+clear all;
+close all;
+n=-2:4;
+x=[ones(1,7)];
+subplot(2,2,1);
+stem(n,x);
+xlabel('n');
+ylabel('amplitude');
+title('x[n]');
+n2=1:6;
+h=[ones(1,6)];
+subplot(2,2,2);
+stem(n2,h);
+xlabel('n');
+ylabel('amplitude');
+title('x[n]');
+w=conv(x,h);
+subplot(2,2,3);
+stem(w);
+xlabel('n');
+ylabel('amplitude');
+title('w[n]');
+subplot(2,2,4);
+stem((-4:7),w);
+xlabel('n');
+ylabel('amplitude');
+title('y[n]');

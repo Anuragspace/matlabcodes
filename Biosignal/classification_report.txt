@@ -1,0 +1,125 @@
+================================================================
+EPILEPSY DETECTION AND CLASSIFICATION - PROJECT REPORT
+================================================================
+
+PROJECT: Automated Detection and Classification of Epileptic
+         Seizures Using EEG Data and Machine Learning
+
+DATASET: BEED (Bangalore EEG Epilepsy Dataset)
+  - Total Samples: 8000
+  - Training Samples: 5600
+  - Testing Samples: 2400
+  - Number of Features: 8 (after selection)
+  - Classes: 4 (Healthy, Generalized Seizure, Focal Seizure, Seizure Event)
+
+================================================================
+CLASSIFICATION RESULTS
+================================================================
+
+1. SVM:
+   - Accuracy:     76.21%
+   - Sensitivity:  76.21%
+   - Specificity:  92.07%
+   - Precision:    76.52%
+   - F1-Score:     76.05%
+   - Training Time: 2.67 seconds
+
+2. KNN:
+   - Accuracy:     72.71%
+   - Sensitivity:  72.71%
+   - Specificity:  90.90%
+   - Precision:    72.83%
+   - F1-Score:     72.64%
+   - Training Time: 1.76 seconds
+
+3. Random Forest:
+   - Accuracy:     78.50%
+   - Sensitivity:  78.50%
+   - Specificity:  92.83%
+   - Precision:    78.61%
+   - F1-Score:     78.44%
+   - Training Time: 3.30 seconds
+
+4. Naive Bayes:
+   - Accuracy:     67.62%
+   - Sensitivity:  67.62%
+   - Specificity:  89.21%
+   - Precision:    66.63%
+   - F1-Score:     66.05%
+   - Training Time: 1.59 seconds
+
+5. Neural Network:
+   - Accuracy:     67.92%
+   - Sensitivity:  67.92%
+   - Specificity:  89.31%
+   - Precision:    64.83%
+   - F1-Score:     64.23%
+   - Training Time: 3.90 seconds
+
+6. Decision Tree:
+   - Accuracy:     68.54%
+   - Sensitivity:  68.54%
+   - Specificity:  89.51%
+   - Precision:    69.04%
+   - F1-Score:     68.58%
+   - Training Time: 0.13 seconds
+
+================================================================
+BEST CLASSIFIER: Random Forest
+================================================================
+
+Overall Performance:
+  - Accuracy:     78.50%
+  - Sensitivity:  78.50%
+  - Specificity:  92.83%
+  - Precision:    78.61%
+  - F1-Score:     78.44%
+
+Per-Class Performance:
+
+  Class 0 (Healthy):
+    - Sensitivity:  100.00%
+    - Specificity:  99.94%
+    - Precision:    99.83%
+    - F1-Score:     99.92%
+
+  Class 1 (Generalized):
+    - Sensitivity:  76.17%
+    - Specificity:  93.78%
+    - Precision:    80.32%
+    - F1-Score:     78.19%
+
+  Class 2 (Focal):
+    - Sensitivity:  77.00%
+    - Specificity:  87.94%
+    - Precision:    68.04%
+    - F1-Score:     72.24%
+
+  Class 3 (Seizure Event):
+    - Sensitivity:  60.83%
+    - Specificity:  89.67%
+    - Precision:    66.24%
+    - F1-Score:     63.42%
+
+
+================================================================
+CONCLUSION
+================================================================
+
+The Random Forest classifier achieved the highest accuracy of 78.50%
+for automated epilepsy detection and classification.
+
+This demonstrates the effectiveness of machine learning
+algorithms in automated seizure detection from EEG signals.
+
+Generated files:
+  - preprocessing_comparison.png
+  - feature_statistics.png
+  - pca_analysis.png
+  - feature_selection_results.png
+  - classifier_comparison.png
+  - all_confusion_matrices.png
+  - detailed_analysis_rf.png
+  - feature_importance.png
+  - performance_summary.csv
+  - classification_report.txt

@@ -1,0 +1,23 @@
+fs=1000;
+f=300;
+t=0:1/fs:1.5;
+s=sin(2*pi*f*t);
+subplot(4,1,1)
+plot(t,s);
+xlabel('time');ylabel('amplitude');title('sine wave');
+subplot(4,1,2);
+f=fft(s,8192);
+n=0:8191;
+f1=[zeros(1,4096) f(4097:8192)];
+fd=f-f1;
+tr=(fs*n)/8192;
+plot(tr,abs(fd));
+xlabel('Freq in Hz');ylabel('Amp');title('Magnitude response');
+subplot(4,1,3);
+org=ifft(fd,8192);
+org1=org(1:1501);
+plot(t,org1);
+xlabel('time');ylabel('amp');title('reconstructed');
+subplot(4,1,4);
+plot(t,(s-org1));
+xlabel('time');ylabel('amp');title('error');

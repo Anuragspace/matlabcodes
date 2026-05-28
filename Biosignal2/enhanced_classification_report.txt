@@ -1,0 +1,101 @@
+================================================================
+ENHANCED EPILEPSY DETECTION AND CLASSIFICATION - REPORT
+================================================================
+
+PROJECT: Enhanced Epilepsy Detection with Advanced Features
+         and Machine Learning Classification
+
+ENHANCEMENTS APPLIED:
+  - Frequency-domain features (50+ total features)
+  - Wavelet-based analysis
+  - Nonlinear dynamics features
+  - Data augmentation (30% increase)
+  - K-fold cross-validation (5 folds)
+  - Ensemble voting classifier
+
+CLASSIFICATION RESULTS
+================================================================
+
+1. SVM
+   - Mean Accuracy:  73.07% +/- 1.73%
+   - Sensitivity:   73.07%
+   - Specificity:   91.02%
+   - K-Fold Range:  71.73% to 75.91%
+
+2. KNN
+   - Mean Accuracy:  74.30% +/- 0.96%
+   - Sensitivity:   74.30%
+   - Specificity:   91.43%
+   - K-Fold Range:  73.51% to 75.82%
+
+3. Random Forest
+   - Mean Accuracy:  81.84% +/- 0.77%
+   - Sensitivity:   81.84%
+   - Specificity:   93.95%
+   - K-Fold Range:  80.72% to 82.79%
+
+4. Naive Bayes
+   - Mean Accuracy:  68.17% +/- 0.78%
+   - Sensitivity:   68.17%
+   - Specificity:   89.39%
+   - K-Fold Range:  67.26% to 69.28%
+
+5. Neural Network
+   - Mean Accuracy:  69.18% +/- 1.83%
+   - Sensitivity:   69.18%
+   - Specificity:   89.73%
+   - K-Fold Range:  66.06% to 70.77%
+
+6. Decision Tree
+   - Mean Accuracy:  70.38% +/- 1.51%
+   - Sensitivity:   70.38%
+   - Specificity:   90.13%
+   - K-Fold Range:  69.38% to 73.03%
+
+================================================================
+BEST CLASSIFIER: Random Forest
+================================================================
+
+Performance Summary:
+  - Mean Accuracy:     81.84%
+  - Std Deviation:     +/- 0.77%
+  - Average Sensitivity: 81.84%
+  - Average Specificity: 93.95%
+
+Overall Statistics:
+  - Average Accuracy (All Classifiers): 72.82%
+  - Maximum Accuracy: 81.84%
+  - Minimum Accuracy: 68.17%
+  - Accuracy Range: 13.66%
+
+Feature Selection:
+  - Original Features: 51
+  - Selected Features: 18
+  - Reduction: 64.7%
+
+Cross-Validation Details:
+  - K-Folds: 5
+  - Stratified: Yes
+  - Data Augmentation: Yes (30% synthetic samples)
+
+================================================================
+CONCLUSION
+================================================================
+
+The Random Forest classifier achieved the highest accuracy of 81.84%
+for automated epilepsy detection and classification using the
+BEED dataset with enhanced feature extraction and preprocessing.
+
+Performance Improvement:
+  - Previous Accuracy: 78.50%
+  - Enhanced Accuracy: 81.84%
+  - Improvement: +3.34%
+
+Generated Files:
+  - enhanced_performance_comparison.png
+  - enhanced_detailed_analysis.png
+  - performance_summary_enhanced.csv
+  - enhanced_classification_report.txt
+
+
+Report Generated: 08-Nov-2025 13:40:01
